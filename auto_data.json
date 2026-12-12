@@ -1,26 +1,26 @@
 {
   "dates": {
-    "1405/09/18": [
+    "1405/09/21": [
       {
-        "TakhtGaz_fundDailyReturn": 0.865
+        "TakhtGaz_fundDailyReturn": 0.0
       },
       {
-        "TakhtGaz_fundSimpleReturn": 7.58
+        "TakhtGaz_fundSimpleReturn": 7.023
       },
       {
-        "TakhtGaz_fundSimpleReturn": 28.598
+        "TakhtGaz_fundSimpleReturn": 25.274
       },
       {
-        "TakhtGaz_fundSimpleReturn": 23.753
+        "TakhtGaz_fundSimpleReturn": 22.333
       },
       {
-        "TakhtGaz_fundSimpleReturn": 69.049
+        "TakhtGaz_fundSimpleReturn": 65.443
       },
       {
-        "TakhtGaz_fundSimpleReturn": 55.947
+        "TakhtGaz_fundSimpleReturn": 51.068
       },
       {
-        "TakhtGaz_fundSimpleReturn": 78.379
+        "TakhtGaz_fundSimpleReturn": 81.597
       },
       {
         "TakhtGaz_fundSimpleReturn": 10.32
@@ -29,37 +29,223 @@
         "TakhtGaz_fundSimpleReturn": -12.04
       },
       {
-        "TakhtGaz_fundNAV": 9218714162705.0
+        "TakhtGaz_fundNAV": 9360846398462.0
       },
       {
-        "AutoCar_fundDailyReturn": 0.374
+        "AutoCar_fundDailyReturn": 0.0
       },
       {
-        "AutoCar_fundSimpleReturn": 8.614
+        "AutoCar_fundSimpleReturn": 8.795
       },
       {
-        "AutoCar_fundSimpleReturn": 31.375
+        "AutoCar_fundSimpleReturn": 28.992
       },
       {
-        "AutoCar_fundSimpleReturn": 30.876
-      },
-      {
-        "AutoCar_fundSimpleReturn": 0.0
+        "AutoCar_fundSimpleReturn": 31.012
       },
       {
         "AutoCar_fundSimpleReturn": 0.0
       },
       {
-        "AutoCar_fundSimpleReturn": 44.967
+        "AutoCar_fundSimpleReturn": 0.0
       },
       {
-        "AutoCar_fundSimpleReturn": 6.86
+        "AutoCar_fundSimpleReturn": 48.159
+      },
+      {
+        "AutoCar_fundSimpleReturn": 7.34
       },
       {
         "AutoCar_fundSimpleReturn": -3.55
       },
       {
-        "AutoCar_fundNAV": 6497349742081.0
+        "AutoCar_fundNAV": 6623046974080.0
+      }
+    ],
+    "1405/09/20": [
+      {
+        "TakhtGaz_fundDailyReturn": 0.0
+      },
+      {
+        "TakhtGaz_fundSimpleReturn": 7.023
+      },
+      {
+        "TakhtGaz_fundSimpleReturn": 25.274
+      },
+      {
+        "TakhtGaz_fundSimpleReturn": 22.333
+      },
+      {
+        "TakhtGaz_fundSimpleReturn": 65.443
+      },
+      {
+        "TakhtGaz_fundSimpleReturn": 51.068
+      },
+      {
+        "TakhtGaz_fundSimpleReturn": 81.597
+      },
+      {
+        "TakhtGaz_fundSimpleReturn": 10.32
+      },
+      {
+        "TakhtGaz_fundSimpleReturn": -12.04
+      },
+      {
+        "TakhtGaz_fundNAV": 9363736322795.0
+      },
+      {
+        "AutoCar_fundDailyReturn": 0.0
+      },
+      {
+        "AutoCar_fundSimpleReturn": 8.795
+      },
+      {
+        "AutoCar_fundSimpleReturn": 28.992
+      },
+      {
+        "AutoCar_fundSimpleReturn": 31.012
+      },
+      {
+        "AutoCar_fundSimpleReturn": 0.0
+      },
+      {
+        "AutoCar_fundSimpleReturn": 0.0
+      },
+      {
+        "AutoCar_fundSimpleReturn": 48.159
+      },
+      {
+        "AutoCar_fundSimpleReturn": 7.34
+      },
+      {
+        "AutoCar_fundSimpleReturn": -3.55
+      },
+      {
+        "AutoCar_fundNAV": 6623046974080.0
+      }
+    ],
+    "1405/09/19": [
+      {
+        "TakhtGaz_fundDailyReturn": -0.065
+      },
+      {
+        "TakhtGaz_fundSimpleReturn": 7.01
+      },
+      {
+        "TakhtGaz_fundSimpleReturn": 25.428
+      },
+      {
+        "TakhtGaz_fundSimpleReturn": 25.995
+      },
+      {
+        "TakhtGaz_fundSimpleReturn": 70.726
+      },
+      {
+        "TakhtGaz_fundSimpleReturn": 50.882
+      },
+      {
+        "TakhtGaz_fundSimpleReturn": 81.597
+      },
+      {
+        "TakhtGaz_fundSimpleReturn": 10.32
+      },
+      {
+        "TakhtGaz_fundSimpleReturn": -12.04
+      },
+      {
+        "TakhtGaz_fundNAV": 9363736322795.0
+      },
+      {
+        "AutoCar_fundDailyReturn": -0.061
+      },
+      {
+        "AutoCar_fundSimpleReturn": 8.794
+      },
+      {
+        "AutoCar_fundSimpleReturn": 28.575
+      },
+      {
+        "AutoCar_fundSimpleReturn": 33.779
+      },
+      {
+        "AutoCar_fundSimpleReturn": 0.0
+      },
+      {
+        "AutoCar_fundSimpleReturn": 0.0
+      },
+      {
+        "AutoCar_fundSimpleReturn": 48.169
+      },
+      {
+        "AutoCar_fundSimpleReturn": 7.34
+      },
+      {
+        "AutoCar_fundSimpleReturn": -3.55
+      },
+      {
+        "AutoCar_fundNAV": 6623046974080.0
+      }
+    ],
+    "1405/09/18": [
+      {
+        "TakhtGaz_fundDailyReturn": 1.871
+      },
+      {
+        "TakhtGaz_fundSimpleReturn": 7.161
+      },
+      {
+        "TakhtGaz_fundSimpleReturn": 27.793
+      },
+      {
+        "TakhtGaz_fundSimpleReturn": 26.068
+      },
+      {
+        "TakhtGaz_fundSimpleReturn": 72.18
+      },
+      {
+        "TakhtGaz_fundSimpleReturn": 54.972
+      },
+      {
+        "TakhtGaz_fundSimpleReturn": 81.716
+      },
+      {
+        "TakhtGaz_fundSimpleReturn": 10.32
+      },
+      {
+        "TakhtGaz_fundSimpleReturn": -12.04
+      },
+      {
+        "TakhtGaz_fundNAV": 9363736322795.0
+      },
+      {
+        "AutoCar_fundDailyReturn": 2.271
+      },
+      {
+        "AutoCar_fundSimpleReturn": 8.884
+      },
+      {
+        "AutoCar_fundSimpleReturn": 31.159
+      },
+      {
+        "AutoCar_fundSimpleReturn": 33.86
+      },
+      {
+        "AutoCar_fundSimpleReturn": 0.0
+      },
+      {
+        "AutoCar_fundSimpleReturn": 0.0
+      },
+      {
+        "AutoCar_fundSimpleReturn": 48.259
+      },
+      {
+        "AutoCar_fundSimpleReturn": 7.34
+      },
+      {
+        "AutoCar_fundSimpleReturn": -3.55
+      },
+      {
+        "AutoCar_fundNAV": 6623046974080.0
       }
     ],
     "1405/09/17": [
@@ -91,7 +277,7 @@
         "TakhtGaz_fundSimpleReturn": -12.04
       },
       {
-        "TakhtGaz_fundNAV": 9207994333499.0
+        "TakhtGaz_fundNAV": 9363736322795.0
       },
       {
         "AutoCar_fundDailyReturn": 0.374
@@ -115,13 +301,13 @@
         "AutoCar_fundSimpleReturn": 44.967
       },
       {
-        "AutoCar_fundSimpleReturn": 6.86
+        "AutoCar_fundSimpleReturn": 7.34
       },
       {
         "AutoCar_fundSimpleReturn": -3.55
       },
       {
-        "AutoCar_fundNAV": 6497349742081.0
+        "AutoCar_fundNAV": 6626104861540.0
       }
     ],
     "1405/09/16": [
@@ -153,7 +339,7 @@
         "TakhtGaz_fundSimpleReturn": -12.04
       },
       {
-        "TakhtGaz_fundNAV": 9207994333499.0
+        "TakhtGaz_fundNAV": 9363736322795.0
       },
       {
         "AutoCar_fundDailyReturn": 0.747
@@ -177,13 +363,13 @@
         "AutoCar_fundSimpleReturn": 44.427
       },
       {
-        "AutoCar_fundSimpleReturn": 6.86
+        "AutoCar_fundSimpleReturn": 7.34
       },
       {
         "AutoCar_fundSimpleReturn": -3.55
       },
       {
-        "AutoCar_fundNAV": 6497349742081.0
+        "AutoCar_fundNAV": 6626104861540.0
       }
     ],
     "1405/09/15": [
@@ -215,7 +401,7 @@
         "TakhtGaz_fundSimpleReturn": -12.04
       },
       {
-        "TakhtGaz_fundNAV": 9207994333499.0
+        "TakhtGaz_fundNAV": 9363736322795.0
       },
       {
         "AutoCar_fundDailyReturn": 3.856
@@ -239,199 +425,13 @@
         "AutoCar_fundSimpleReturn": 43.356
       },
       {
-        "AutoCar_fundSimpleReturn": 6.86
+        "AutoCar_fundSimpleReturn": 7.34
       },
       {
         "AutoCar_fundSimpleReturn": -3.55
       },
       {
-        "AutoCar_fundNAV": 6497349742081.0
-      }
-    ],
-    "1405/09/14": [
-      {
-        "TakhtGaz_fundDailyReturn": 1.14
-      },
-      {
-        "TakhtGaz_fundSimpleReturn": 5.008
-      },
-      {
-        "TakhtGaz_fundSimpleReturn": 24.977
-      },
-      {
-        "TakhtGaz_fundSimpleReturn": 21.517
-      },
-      {
-        "TakhtGaz_fundSimpleReturn": 71.905
-      },
-      {
-        "TakhtGaz_fundSimpleReturn": 53.357
-      },
-      {
-        "TakhtGaz_fundSimpleReturn": 71.616
-      },
-      {
-        "TakhtGaz_fundSimpleReturn": 10.32
-      },
-      {
-        "TakhtGaz_fundSimpleReturn": -12.04
-      },
-      {
-        "TakhtGaz_fundNAV": 9207994333499.0
-      },
-      {
-        "AutoCar_fundDailyReturn": 1.359
-      },
-      {
-        "AutoCar_fundSimpleReturn": 5.555
-      },
-      {
-        "AutoCar_fundSimpleReturn": 25.318
-      },
-      {
-        "AutoCar_fundSimpleReturn": 27.484
-      },
-      {
-        "AutoCar_fundSimpleReturn": 0.0
-      },
-      {
-        "AutoCar_fundSimpleReturn": 0.0
-      },
-      {
-        "AutoCar_fundSimpleReturn": 38.033
-      },
-      {
-        "AutoCar_fundSimpleReturn": 6.86
-      },
-      {
-        "AutoCar_fundSimpleReturn": -3.55
-      },
-      {
-        "AutoCar_fundNAV": 6497349742081.0
-      }
-    ],
-    "1405/09/13": [
-      {
-        "TakhtGaz_fundDailyReturn": -0.012
-      },
-      {
-        "TakhtGaz_fundSimpleReturn": 6.414
-      },
-      {
-        "TakhtGaz_fundSimpleReturn": 23.728
-      },
-      {
-        "TakhtGaz_fundSimpleReturn": 21.954
-      },
-      {
-        "TakhtGaz_fundSimpleReturn": 65.228
-      },
-      {
-        "TakhtGaz_fundSimpleReturn": 51.601
-      },
-      {
-        "TakhtGaz_fundSimpleReturn": 69.681
-      },
-      {
-        "TakhtGaz_fundSimpleReturn": 10.32
-      },
-      {
-        "TakhtGaz_fundSimpleReturn": -12.04
-      },
-      {
-        "TakhtGaz_fundNAV": 9207994333499.0
-      },
-      {
-        "AutoCar_fundDailyReturn": 0.0
-      },
-      {
-        "AutoCar_fundSimpleReturn": 7.284
-      },
-      {
-        "AutoCar_fundSimpleReturn": 23.727
-      },
-      {
-        "AutoCar_fundSimpleReturn": 28.166
-      },
-      {
-        "AutoCar_fundSimpleReturn": 0.0
-      },
-      {
-        "AutoCar_fundSimpleReturn": 0.0
-      },
-      {
-        "AutoCar_fundSimpleReturn": 36.182
-      },
-      {
-        "AutoCar_fundSimpleReturn": 6.86
-      },
-      {
-        "AutoCar_fundSimpleReturn": -3.55
-      },
-      {
-        "AutoCar_fundNAV": 6497349742081.0
-      }
-    ],
-    "1405/09/12": [
-      {
-        "TakhtGaz_fundDailyReturn": 0.076
-      },
-      {
-        "TakhtGaz_fundSimpleReturn": 6.414
-      },
-      {
-        "TakhtGaz_fundSimpleReturn": 25.075
-      },
-      {
-        "TakhtGaz_fundSimpleReturn": 24.495
-      },
-      {
-        "TakhtGaz_fundSimpleReturn": 68.421
-      },
-      {
-        "TakhtGaz_fundSimpleReturn": 51.766
-      },
-      {
-        "TakhtGaz_fundSimpleReturn": 69.701
-      },
-      {
-        "TakhtGaz_fundSimpleReturn": 10.32
-      },
-      {
-        "TakhtGaz_fundSimpleReturn": -12.04
-      },
-      {
-        "TakhtGaz_fundNAV": 9207994333499.0
-      },
-      {
-        "AutoCar_fundDailyReturn": 0.022
-      },
-      {
-        "AutoCar_fundSimpleReturn": 7.283
-      },
-      {
-        "AutoCar_fundSimpleReturn": 24.906
-      },
-      {
-        "AutoCar_fundSimpleReturn": 29.963
-      },
-      {
-        "AutoCar_fundSimpleReturn": 0.0
-      },
-      {
-        "AutoCar_fundSimpleReturn": 0.0
-      },
-      {
-        "AutoCar_fundSimpleReturn": 36.192
-      },
-      {
-        "AutoCar_fundSimpleReturn": 6.86
-      },
-      {
-        "AutoCar_fundSimpleReturn": -3.55
-      },
-      {
-        "AutoCar_fundNAV": 6497349742081.0
+        "AutoCar_fundNAV": 6626104861540.0
       }
     ]
   },
@@ -872,6 +872,18 @@
       {
         "date": "1405/09/17",
         "nav": 14488.0
+      },
+      {
+        "date": "1405/09/18",
+        "nav": 14817.0
+      },
+      {
+        "date": "1405/09/19",
+        "nav": 14808.0
+      },
+      {
+        "date": "1405/09/20",
+        "nav": 14807.0
       }
     ]
   }
