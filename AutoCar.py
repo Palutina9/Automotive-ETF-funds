@@ -30,14 +30,14 @@ def fa_to_float(s):
     s = s.replace(",", "")
     return -float(s) if negative else float(s)
 
-def akharin_tarikh(n=7):
+def akharin_tarikh(n=30):
     emrooz = jdatetime.date.today()
     return [(emrooz - jdatetime.timedelta(days=i)).strftime("%Y/%m/%d") for i in range(n)]
 # ---------- Safe request wrappers ----------
 headers = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
 }
-dates = akharin_tarikh(7)
+dates = akharin_tarikh(30)
 all_data = {}
 
 def safe_get(url, **kwargs):
