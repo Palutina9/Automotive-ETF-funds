@@ -1,41 +1,41 @@
 {
   "dates": {
-    "1405/10/07": [
+    "1405/10/08": [
       {
         "key": "SIMPLE_WEEKLY",
-        "fromDate": "1405/09/29",
-        "toDate": "1405/10/06",
-        "marketSimpleReturn": 3.27
+        "fromDate": "1405/09/30",
+        "toDate": "1405/10/07",
+        "marketSimpleReturn": 7.46
       },
       {
         "key": "SIMPLE_MONTHLY",
-        "fromDate": "1405/09/06",
-        "toDate": "1405/10/06",
-        "marketSimpleReturn": 24.62
+        "fromDate": "1405/09/07",
+        "toDate": "1405/10/07",
+        "marketSimpleReturn": 25.82
       },
       {
         "key": "SIMPLE_MONTHLY3",
-        "fromDate": "1405/07/06",
-        "toDate": "1405/10/06",
-        "marketSimpleReturn": 44.91
+        "fromDate": "1405/07/07",
+        "toDate": "1405/10/07",
+        "marketSimpleReturn": 47.43
       },
       {
         "key": "SIMPLE_MONTHLY6",
-        "fromDate": "1405/04/09",
-        "toDate": "1405/10/06",
-        "marketSimpleReturn": 110.8
+        "fromDate": "1405/04/10",
+        "toDate": "1405/10/07",
+        "marketSimpleReturn": 115.86
       },
       {
         "key": "SIMPLE_YEARLY",
-        "fromDate": "1404/10/06",
-        "toDate": "1405/10/06",
-        "marketSimpleReturn": 163.68
+        "fromDate": "1404/10/07",
+        "toDate": "1405/10/07",
+        "marketSimpleReturn": 169.12
       },
       {
         "key": "SIMPLE_ALL_DAYS",
         "fromDate": "1404/09/24",
-        "toDate": "1405/10/06",
-        "marketSimpleReturn": 189.9
+        "toDate": "1405/10/07",
+        "marketSimpleReturn": 200.3
       },
       {
         "key": "MAX_SIMPLE_WEEKLY",
@@ -50,37 +50,37 @@
         "marketSimpleReturn": 0.0
       },
       {
-        "marketDailyReturn": 0.0
+        "marketDailyReturn": 3.59
       },
       {
-        "dailyReturnDate": "1405/10/06"
+        "dailyReturnDate": "1405/10/07"
       },
       {
-        "indexWeeklyReturn": 1.8655437421910022
+        "indexWeeklyReturn": 1.057202937148336
       },
       {
-        "indexMonthlyReturn": 39.10506356416456
+        "indexMonthlyReturn": 35.73369569478835
       },
       {
-        "indexQuarterlyReturn": 60.442094084928556
+        "indexQuarterlyReturn": 61.7589496799514
       },
       {
-        "indexSixmonthsReturn": 108.70580251594504
+        "indexSixmonthsReturn": 103.60421542912925
       },
       {
-        "indexAnnualReturn": 85.7926113521346
+        "indexAnnualReturn": 85.71728663141994
       },
       {
-        "indexDailyReturn": -2.4703734400124255
+        "indexDailyReturn": 0.1532966237598809
       },
       {
-        "AutoCar_tseWeeklyReturn": 1.8161669642307456
+        "AutoCar_tseWeeklyReturn": -0.1150051449670117
       },
       {
-        "AutoCar_tseMonthlyReturn": 30.900744024062053
+        "AutoCar_tseMonthlyReturn": 26.91893554837717
       },
       {
-        "AutoCar_tseQuarterlyReturn": 54.73428143712575
+        "AutoCar_tseQuarterlyReturn": 54.29640018700327
       },
       {
         "AutoCar_tseSixmonthsReturn": null
@@ -89,115 +89,115 @@
         "AutoCar_tseAnnualReturn": null
       },
       {
-        "AutoCar_tseDailyReturn": -1.0411680229775013
+        "AutoCar_tseDailyReturn": -0.21768049340911838
       },
       {
-        "Khodran_tseWeeklyReturn": -4.4349796811503595
+        "Khodran_tseWeeklyReturn": -4.200727500293347
       },
       {
-        "Khodran_tseMonthlyReturn": 35.458321794516756
+        "Khodran_tseMonthlyReturn": 32.009270238223564
       },
       {
-        "Khodran_tseQuarterlyReturn": 54.59544879898862
+        "Khodran_tseQuarterlyReturn": 54.490980194272744
       },
       {
-        "Khodran_tseSixmonthsReturn": 109.84126984126985
+        "Khodran_tseSixmonthsReturn": 105.06530475552577
       },
       {
-        "Khodran_tseAnnualReturn": 88.71141975308642
+        "Khodran_tseAnnualReturn": 88.40769230769232
       },
       {
-        "Khodran_tseDailyReturn": -4.44244744862077
+        "Khodran_tseDailyReturn": 0.14719712147851333
       },
       {
-        "AutoAgah_tseWeeklyReturn": -5.968251786695987
+        "AutoAgah_tseWeeklyReturn": -3.3841066591620645
       },
       {
-        "AutoAgah_tseMonthlyReturn": 26.80474469465295
+        "AutoAgah_tseMonthlyReturn": 23.582613390928724
       },
       {
-        "AutoAgah_tseQuarterlyReturn": 51.81117213069285
+        "AutoAgah_tseQuarterlyReturn": 52.982788391912216
       },
       {
-        "AutoAgah_tseSixmonthsReturn": 111.80249206717747
+        "AutoAgah_tseSixmonthsReturn": 107.45524586449126
       },
       {
-        "AutoAgah_tseAnnualReturn": 94.22995031937545
+        "AutoAgah_tseAnnualReturn": 92.19734079776067
       },
       {
-        "AutoAgah_tseDailyReturn": -4.260976036382718
+        "AutoAgah_tseDailyReturn": 0.358095516497972
       },
       {
-        "AutoDariush_tseWeeklyReturn": -1.5895892501377642
+        "AutoDariush_tseWeeklyReturn": 1.3414686918516594
       },
       {
-        "AutoDariush_tseMonthlyReturn": 26.4832470716426
+        "AutoDariush_tseMonthlyReturn": 24.888011945392492
       },
       {
-        "AutoDariush_tseQuarterlyReturn": 39.56116621581004
+        "AutoDariush_tseQuarterlyReturn": 41.70145821988262
       },
       {
-        "AutoDariush_tseSixmonthsReturn": 90.87396201595001
+        "AutoDariush_tseSixmonthsReturn": 90.05843207271546
       },
       {
-        "AutoDariush_tseAnnualReturn": 80.15053930317374
+        "AutoDariush_tseAnnualReturn": 80.03536285362853
       },
       {
-        "AutoDariush_tseDailyReturn": -2.813127930341594
+        "AutoDariush_tseDailyReturn": 0.8743969676085458
       },
       {
-        "TakhtGaz_tseWeeklyReturn": -7.762412151439582
+        "TakhtGaz_tseWeeklyReturn": -4.899242004067295
       },
       {
-        "TakhtGaz_tseMonthlyReturn": 27.60632292058713
+        "TakhtGaz_tseMonthlyReturn": 25.356403070549533
       },
       {
-        "TakhtGaz_tseQuarterlyReturn": 60.85237605756306
+        "TakhtGaz_tseQuarterlyReturn": 60.64959400374765
       },
       {
-        "TakhtGaz_tseSixmonthsReturn": 86.77010650018362
+        "TakhtGaz_tseSixmonthsReturn": 83.94421598426605
       },
       {
-        "TakhtGaz_tseAnnualReturn": 57.51451800232288
+        "TakhtGaz_tseAnnualReturn": 56.3050744454573
       },
       {
-        "TakhtGaz_tseDailyReturn": -3.2207421503330163
+        "TakhtGaz_tseDailyReturn": 1.1453571253010864
       },
       {
-        "BehinRo_tseWeeklyReturn": -1.4058271535514708
+        "BehinRo_tseWeeklyReturn": 0.40190906807334836
       },
       {
-        "BehinRo_tseMonthlyReturn": 32.02033036848793
+        "BehinRo_tseMonthlyReturn": 27.974202991355256
       },
       {
-        "BehinRo_tseQuarterlyReturn": 49.7757608115323
+        "BehinRo_tseQuarterlyReturn": 49.52436938862762
       },
       {
-        "BehinRo_tseSixmonthsReturn": 109.3038871894352
+        "BehinRo_tseSixmonthsReturn": 103.09959349593495
       },
       {
-        "BehinRo_tseAnnualReturn": 78.79541108986615
+        "BehinRo_tseAnnualReturn": 76.97027197975964
       },
       {
-        "BehinRo_tseDailyReturn": -0.5318583129454314
+        "BehinRo_tseDailyReturn": -0.2637864043061348
       },
       {
-        "AutoAgah_fundSimpleReturn": 3.02
+        "AutoAgah_fundSimpleReturn": 2.35
       },
       {
-        "AutoAgah_fundSimpleReturn": 30.75
+        "AutoAgah_fundSimpleReturn": 29.6
       },
       {
-        "AutoAgah_fundSimpleReturn": 56.91
+        "AutoAgah_fundSimpleReturn": 60.78
       },
       {
-        "AutoAgah_fundSimpleReturn": 108.12
+        "AutoAgah_fundSimpleReturn": 109.04
       },
       {
-        "AutoAgah_fundSimpleReturn": 99.35
+        "AutoAgah_fundSimpleReturn": 101.13
       },
       {
-        "AutoAgah_fundSimpleReturn": 177.5
+        "AutoAgah_fundSimpleReturn": 177.36
       },
       {
         "AutoAgah_fundSimpleReturn": 16.4
@@ -206,28 +206,28 @@
         "AutoAgah_fundSimpleReturn": -13.61
       },
       {
-        "AutoAgah_fundDailyReturn": -0.23
+        "AutoAgah_fundDailyReturn": 2.01
       },
       {
-        "AutoAgah_fundNAV": 16777360057026.0
+        "AutoAgah_fundNAV": 16974741128219.0
       },
       {
-        "AutoDariush_fundSimpleReturn": 3.09
+        "AutoDariush_fundSimpleReturn": 2.44
       },
       {
-        "AutoDariush_fundSimpleReturn": 27.83
+        "AutoDariush_fundSimpleReturn": 27.47
       },
       {
-        "AutoDariush_fundSimpleReturn": 43.94
+        "AutoDariush_fundSimpleReturn": 47.1
       },
       {
-        "AutoDariush_fundSimpleReturn": 98.08
+        "AutoDariush_fundSimpleReturn": 99.29
       },
       {
-        "AutoDariush_fundSimpleReturn": 83.17
+        "AutoDariush_fundSimpleReturn": 85.99
       },
       {
-        "AutoDariush_fundSimpleReturn": 134.09
+        "AutoDariush_fundSimpleReturn": 134.49
       },
       {
         "AutoDariush_fundSimpleReturn": 27.95
@@ -236,28 +236,28 @@
         "AutoDariush_fundSimpleReturn": -18.01
       },
       {
-        "AutoDariush_fundDailyReturn": -0.37
+        "AutoDariush_fundDailyReturn": 2.19
       },
       {
-        "AutoDariush_fundNAV": 14661800486257.0
+        "AutoDariush_fundNAV": 14982716311696.0
       },
       {
-        "BehinRo_fundSimpleReturn": 4.24
+        "BehinRo_fundSimpleReturn": 3.13
       },
       {
-        "BehinRo_fundSimpleReturn": 32.74
+        "BehinRo_fundSimpleReturn": 32.16
       },
       {
-        "BehinRo_fundSimpleReturn": 51.98
+        "BehinRo_fundSimpleReturn": 55.11
       },
       {
-        "BehinRo_fundSimpleReturn": 97.54
+        "BehinRo_fundSimpleReturn": 98.4
       },
       {
-        "BehinRo_fundSimpleReturn": 81.44
+        "BehinRo_fundSimpleReturn": 83.56
       },
       {
-        "BehinRo_fundSimpleReturn": 178.21
+        "BehinRo_fundSimpleReturn": 180.95
       },
       {
         "BehinRo_fundSimpleReturn": 30.15
@@ -266,34 +266,330 @@
         "BehinRo_fundSimpleReturn": -19.99
       },
       {
-        "BehinRo_fundDailyReturn": 0.08
+        "BehinRo_fundDailyReturn": 1.93
       },
       {
-        "BehinRo_fundNAV": 23946401464672.0
+        "BehinRo_fundNAV": 24157569032218.0
       },
       {
-        "Khodran_fundSimpleReturn": 2.31
+        "Khodran_fundSimpleReturn": 1.26
       },
       {
-        "Khodran_fundSimpleReturn": 35.74
+        "Khodran_fundSimpleReturn": 34.84
       },
       {
-        "Khodran_fundSimpleReturn": 56.9
+        "Khodran_fundSimpleReturn": 60.62
       },
       {
-        "Khodran_fundSimpleReturn": 110.74
+        "Khodran_fundSimpleReturn": 111.61
       },
       {
-        "Khodran_fundSimpleReturn": 93.86
+        "Khodran_fundSimpleReturn": 95.77
       },
       {
-        "Khodran_fundSimpleReturn": 148.29
+        "Khodran_fundSimpleReturn": 153.36
       },
       {
-        "Khodran_fundDailyReturn": -1.0324
+        "Khodran_fundDailyReturn": 2.042
       },
       {
-        "Khodran_fundNAV": 22291699314533.0
+        "Khodran_fundNAV": 23184860439926.0
+      }
+    ],
+    "1405/10/07": [
+      {
+        "key": "SIMPLE_WEEKLY",
+        "fromDate": "1405/09/30",
+        "toDate": "1405/10/07",
+        "marketSimpleReturn": 7.46
+      },
+      {
+        "key": "SIMPLE_MONTHLY",
+        "fromDate": "1405/09/07",
+        "toDate": "1405/10/07",
+        "marketSimpleReturn": 25.82
+      },
+      {
+        "key": "SIMPLE_MONTHLY3",
+        "fromDate": "1405/07/07",
+        "toDate": "1405/10/07",
+        "marketSimpleReturn": 47.43
+      },
+      {
+        "key": "SIMPLE_MONTHLY6",
+        "fromDate": "1405/04/10",
+        "toDate": "1405/10/07",
+        "marketSimpleReturn": 115.86
+      },
+      {
+        "key": "SIMPLE_YEARLY",
+        "fromDate": "1404/10/07",
+        "toDate": "1405/10/07",
+        "marketSimpleReturn": 169.12
+      },
+      {
+        "key": "SIMPLE_ALL_DAYS",
+        "fromDate": "1404/09/24",
+        "toDate": "1405/10/07",
+        "marketSimpleReturn": 200.3
+      },
+      {
+        "key": "MAX_SIMPLE_WEEKLY",
+        "fromDate": "1405/02/27",
+        "toDate": "1405/03/03",
+        "marketSimpleReturn": 5.27
+      },
+      {
+        "key": "MIN_SIMPLE_WEEKLY",
+        "fromDate": "1405/01/21",
+        "toDate": "1405/01/28",
+        "marketSimpleReturn": 0.0
+      },
+      {
+        "marketDailyReturn": 3.59
+      },
+      {
+        "dailyReturnDate": "1405/10/07"
+      },
+      {
+        "indexWeeklyReturn": 1.057202937148336
+      },
+      {
+        "indexMonthlyReturn": 35.73369569478835
+      },
+      {
+        "indexQuarterlyReturn": 61.7589496799514
+      },
+      {
+        "indexSixmonthsReturn": 103.60421542912925
+      },
+      {
+        "indexAnnualReturn": 85.71728663141994
+      },
+      {
+        "indexDailyReturn": 0.1532966237598809
+      },
+      {
+        "AutoCar_tseWeeklyReturn": -0.1150051449670117
+      },
+      {
+        "AutoCar_tseMonthlyReturn": 26.91893554837717
+      },
+      {
+        "AutoCar_tseQuarterlyReturn": 54.29640018700327
+      },
+      {
+        "AutoCar_tseSixmonthsReturn": null
+      },
+      {
+        "AutoCar_tseAnnualReturn": null
+      },
+      {
+        "AutoCar_tseDailyReturn": -0.21768049340911838
+      },
+      {
+        "Khodran_tseWeeklyReturn": -4.200727500293347
+      },
+      {
+        "Khodran_tseMonthlyReturn": 32.009270238223564
+      },
+      {
+        "Khodran_tseQuarterlyReturn": 54.490980194272744
+      },
+      {
+        "Khodran_tseSixmonthsReturn": 105.06530475552577
+      },
+      {
+        "Khodran_tseAnnualReturn": 88.40769230769232
+      },
+      {
+        "Khodran_tseDailyReturn": 0.14719712147851333
+      },
+      {
+        "AutoAgah_tseWeeklyReturn": -3.3841066591620645
+      },
+      {
+        "AutoAgah_tseMonthlyReturn": 23.582613390928724
+      },
+      {
+        "AutoAgah_tseQuarterlyReturn": 52.982788391912216
+      },
+      {
+        "AutoAgah_tseSixmonthsReturn": 107.45524586449126
+      },
+      {
+        "AutoAgah_tseAnnualReturn": 92.19734079776067
+      },
+      {
+        "AutoAgah_tseDailyReturn": 0.358095516497972
+      },
+      {
+        "AutoDariush_tseWeeklyReturn": 1.3414686918516594
+      },
+      {
+        "AutoDariush_tseMonthlyReturn": 24.888011945392492
+      },
+      {
+        "AutoDariush_tseQuarterlyReturn": 41.70145821988262
+      },
+      {
+        "AutoDariush_tseSixmonthsReturn": 90.05843207271546
+      },
+      {
+        "AutoDariush_tseAnnualReturn": 80.03536285362853
+      },
+      {
+        "AutoDariush_tseDailyReturn": 0.8743969676085458
+      },
+      {
+        "TakhtGaz_tseWeeklyReturn": -4.899242004067295
+      },
+      {
+        "TakhtGaz_tseMonthlyReturn": 25.356403070549533
+      },
+      {
+        "TakhtGaz_tseQuarterlyReturn": 60.64959400374765
+      },
+      {
+        "TakhtGaz_tseSixmonthsReturn": 83.94421598426605
+      },
+      {
+        "TakhtGaz_tseAnnualReturn": 56.3050744454573
+      },
+      {
+        "TakhtGaz_tseDailyReturn": 1.1453571253010864
+      },
+      {
+        "BehinRo_tseWeeklyReturn": 0.40190906807334836
+      },
+      {
+        "BehinRo_tseMonthlyReturn": 27.974202991355256
+      },
+      {
+        "BehinRo_tseQuarterlyReturn": 49.52436938862762
+      },
+      {
+        "BehinRo_tseSixmonthsReturn": 103.09959349593495
+      },
+      {
+        "BehinRo_tseAnnualReturn": 76.97027197975964
+      },
+      {
+        "BehinRo_tseDailyReturn": -0.2637864043061348
+      },
+      {
+        "AutoAgah_fundSimpleReturn": 2.35
+      },
+      {
+        "AutoAgah_fundSimpleReturn": 29.6
+      },
+      {
+        "AutoAgah_fundSimpleReturn": 60.78
+      },
+      {
+        "AutoAgah_fundSimpleReturn": 109.04
+      },
+      {
+        "AutoAgah_fundSimpleReturn": 101.13
+      },
+      {
+        "AutoAgah_fundSimpleReturn": 177.36
+      },
+      {
+        "AutoAgah_fundSimpleReturn": 16.4
+      },
+      {
+        "AutoAgah_fundSimpleReturn": -13.61
+      },
+      {
+        "AutoAgah_fundDailyReturn": 2.01
+      },
+      {
+        "AutoAgah_fundNAV": 16974741128219.0
+      },
+      {
+        "AutoDariush_fundSimpleReturn": 2.44
+      },
+      {
+        "AutoDariush_fundSimpleReturn": 27.47
+      },
+      {
+        "AutoDariush_fundSimpleReturn": 47.1
+      },
+      {
+        "AutoDariush_fundSimpleReturn": 99.29
+      },
+      {
+        "AutoDariush_fundSimpleReturn": 85.99
+      },
+      {
+        "AutoDariush_fundSimpleReturn": 134.49
+      },
+      {
+        "AutoDariush_fundSimpleReturn": 27.95
+      },
+      {
+        "AutoDariush_fundSimpleReturn": -18.01
+      },
+      {
+        "AutoDariush_fundDailyReturn": 2.19
+      },
+      {
+        "AutoDariush_fundNAV": 14982716311696.0
+      },
+      {
+        "BehinRo_fundSimpleReturn": 3.13
+      },
+      {
+        "BehinRo_fundSimpleReturn": 32.16
+      },
+      {
+        "BehinRo_fundSimpleReturn": 55.11
+      },
+      {
+        "BehinRo_fundSimpleReturn": 98.4
+      },
+      {
+        "BehinRo_fundSimpleReturn": 83.56
+      },
+      {
+        "BehinRo_fundSimpleReturn": 180.95
+      },
+      {
+        "BehinRo_fundSimpleReturn": 30.15
+      },
+      {
+        "BehinRo_fundSimpleReturn": -19.99
+      },
+      {
+        "BehinRo_fundDailyReturn": 1.93
+      },
+      {
+        "BehinRo_fundNAV": 24157569032218.0
+      },
+      {
+        "Khodran_fundSimpleReturn": 1.26
+      },
+      {
+        "Khodran_fundSimpleReturn": 34.84
+      },
+      {
+        "Khodran_fundSimpleReturn": 60.62
+      },
+      {
+        "Khodran_fundSimpleReturn": 111.61
+      },
+      {
+        "Khodran_fundSimpleReturn": 95.77
+      },
+      {
+        "Khodran_fundSimpleReturn": 153.36
+      },
+      {
+        "Khodran_fundDailyReturn": 2.042
+      },
+      {
+        "Khodran_fundNAV": 23184860439926.0
       }
     ],
     "1405/10/06": [
@@ -346,10 +642,10 @@
         "marketSimpleReturn": 0.0
       },
       {
-        "marketDailyReturn": 0.0
+        "marketDailyReturn": 3.59
       },
       {
-        "dailyReturnDate": "1405/10/06"
+        "dailyReturnDate": "1405/10/07"
       },
       {
         "indexWeeklyReturn": 1.8655437421910022
@@ -367,7 +663,7 @@
         "indexAnnualReturn": 85.7926113521346
       },
       {
-        "indexDailyReturn": -2.4703734400124255
+        "indexDailyReturn": 0.1532966237598809
       },
       {
         "AutoCar_tseWeeklyReturn": 1.8161669642307456
@@ -385,7 +681,7 @@
         "AutoCar_tseAnnualReturn": null
       },
       {
-        "AutoCar_tseDailyReturn": -1.0411680229775013
+        "AutoCar_tseDailyReturn": -0.21768049340911838
       },
       {
         "Khodran_tseWeeklyReturn": -4.4349796811503595
@@ -403,7 +699,7 @@
         "Khodran_tseAnnualReturn": 88.71141975308642
       },
       {
-        "Khodran_tseDailyReturn": -4.44244744862077
+        "Khodran_tseDailyReturn": 0.14719712147851333
       },
       {
         "AutoAgah_tseWeeklyReturn": -5.968251786695987
@@ -421,7 +717,7 @@
         "AutoAgah_tseAnnualReturn": 94.22995031937545
       },
       {
-        "AutoAgah_tseDailyReturn": -4.260976036382718
+        "AutoAgah_tseDailyReturn": 0.358095516497972
       },
       {
         "AutoDariush_tseWeeklyReturn": -1.5895892501377642
@@ -439,7 +735,7 @@
         "AutoDariush_tseAnnualReturn": 80.15053930317374
       },
       {
-        "AutoDariush_tseDailyReturn": -2.813127930341594
+        "AutoDariush_tseDailyReturn": 0.8743969676085458
       },
       {
         "TakhtGaz_tseWeeklyReturn": -7.762412151439582
@@ -457,7 +753,7 @@
         "TakhtGaz_tseAnnualReturn": 57.51451800232288
       },
       {
-        "TakhtGaz_tseDailyReturn": -3.2207421503330163
+        "TakhtGaz_tseDailyReturn": 1.1453571253010864
       },
       {
         "BehinRo_tseWeeklyReturn": -1.4058271535514708
@@ -475,7 +771,7 @@
         "BehinRo_tseAnnualReturn": 78.79541108986615
       },
       {
-        "BehinRo_tseDailyReturn": -0.5318583129454314
+        "BehinRo_tseDailyReturn": -0.2637864043061348
       },
       {
         "AutoAgah_fundSimpleReturn": 3.02
@@ -502,10 +798,10 @@
         "AutoAgah_fundSimpleReturn": -13.61
       },
       {
-        "AutoAgah_fundDailyReturn": -0.23
+        "AutoAgah_fundDailyReturn": 2.01
       },
       {
-        "AutoAgah_fundNAV": 16777360057026.0
+        "AutoAgah_fundNAV": 16974741128219.0
       },
       {
         "AutoDariush_fundSimpleReturn": 3.09
@@ -532,10 +828,10 @@
         "AutoDariush_fundSimpleReturn": -18.01
       },
       {
-        "AutoDariush_fundDailyReturn": -0.37
+        "AutoDariush_fundDailyReturn": 2.19
       },
       {
-        "AutoDariush_fundNAV": 14661800486257.0
+        "AutoDariush_fundNAV": 14982716311696.0
       },
       {
         "BehinRo_fundSimpleReturn": 4.24
@@ -562,10 +858,10 @@
         "BehinRo_fundSimpleReturn": -19.99
       },
       {
-        "BehinRo_fundDailyReturn": 0.08
+        "BehinRo_fundDailyReturn": 1.93
       },
       {
-        "BehinRo_fundNAV": 23946401464672.0
+        "BehinRo_fundNAV": 24157569032218.0
       },
       {
         "Khodran_fundSimpleReturn": 2.31
@@ -589,7 +885,7 @@
         "Khodran_fundDailyReturn": -1.0324
       },
       {
-        "Khodran_fundNAV": 22291699314533.0
+        "Khodran_fundNAV": 23184860439926.0
       }
     ],
     "1405/10/05": [
@@ -642,10 +938,10 @@
         "marketSimpleReturn": 0.0
       },
       {
-        "marketDailyReturn": 0.0
+        "marketDailyReturn": 3.59
       },
       {
-        "dailyReturnDate": "1405/10/06"
+        "dailyReturnDate": "1405/10/07"
       },
       {
         "indexWeeklyReturn": 4.000140842590804
@@ -663,7 +959,7 @@
         "indexAnnualReturn": 92.87460602155781
       },
       {
-        "indexDailyReturn": -2.4703734400124255
+        "indexDailyReturn": 0.1532966237598809
       },
       {
         "AutoCar_tseWeeklyReturn": 0.011968880909634948
@@ -681,7 +977,7 @@
         "AutoCar_tseAnnualReturn": null
       },
       {
-        "AutoCar_tseDailyReturn": -1.0411680229775013
+        "AutoCar_tseDailyReturn": -0.21768049340911838
       },
       {
         "Khodran_tseWeeklyReturn": 1.2380839365531426
@@ -699,7 +995,7 @@
         "Khodran_tseAnnualReturn": 100.10946051602814
       },
       {
-        "Khodran_tseDailyReturn": -4.44244744862077
+        "Khodran_tseDailyReturn": 0.14719712147851333
       },
       {
         "AutoAgah_tseWeeklyReturn": -0.7706460235359461
@@ -717,7 +1013,7 @@
         "AutoAgah_tseAnnualReturn": 108.64963503649636
       },
       {
-        "AutoAgah_tseDailyReturn": -4.260976036382718
+        "AutoAgah_tseDailyReturn": 0.358095516497972
       },
       {
         "AutoDariush_tseWeeklyReturn": -1.015207392367298
@@ -735,7 +1031,7 @@
         "AutoDariush_tseAnnualReturn": 87.53336473543727
       },
       {
-        "AutoDariush_tseDailyReturn": -2.813127930341594
+        "AutoDariush_tseDailyReturn": 0.8743969676085458
       },
       {
         "TakhtGaz_tseWeeklyReturn": -3.4584117944242867
@@ -753,7 +1049,7 @@
         "TakhtGaz_tseAnnualReturn": 66.23171213918545
       },
       {
-        "TakhtGaz_tseDailyReturn": -3.2207421503330163
+        "TakhtGaz_tseDailyReturn": 1.1453571253010864
       },
       {
         "BehinRo_tseWeeklyReturn": -1.10803324099723
@@ -771,7 +1067,7 @@
         "BehinRo_tseAnnualReturn": 82.3076923076923
       },
       {
-        "BehinRo_tseDailyReturn": -0.5318583129454314
+        "BehinRo_tseDailyReturn": -0.2637864043061348
       },
       {
         "AutoAgah_fundSimpleReturn": 2.66
@@ -798,10 +1094,10 @@
         "AutoAgah_fundSimpleReturn": -13.61
       },
       {
-        "AutoAgah_fundDailyReturn": -0.23
+        "AutoAgah_fundDailyReturn": 2.01
       },
       {
-        "AutoAgah_fundNAV": 16777360057026.0
+        "AutoAgah_fundNAV": 16974741128219.0
       },
       {
         "AutoDariush_fundSimpleReturn": 2.27
@@ -828,10 +1124,10 @@
         "AutoDariush_fundSimpleReturn": -18.01
       },
       {
-        "AutoDariush_fundDailyReturn": -0.37
+        "AutoDariush_fundDailyReturn": 2.19
       },
       {
-        "AutoDariush_fundNAV": 14661800486257.0
+        "AutoDariush_fundNAV": 14982716311696.0
       },
       {
         "BehinRo_fundSimpleReturn": 3.31
@@ -858,10 +1154,10 @@
         "BehinRo_fundSimpleReturn": -19.99
       },
       {
-        "BehinRo_fundDailyReturn": 0.08
+        "BehinRo_fundDailyReturn": 1.93
       },
       {
-        "BehinRo_fundNAV": 23946401464672.0
+        "BehinRo_fundNAV": 24157569032218.0
       },
       {
         "Khodran_fundSimpleReturn": 2.69
@@ -885,7 +1181,7 @@
         "Khodran_fundDailyReturn": 0.2197
       },
       {
-        "Khodran_fundNAV": 22291699314533.0
+        "Khodran_fundNAV": 23184860439926.0
       }
     ],
     "1405/10/04": [
@@ -938,10 +1234,10 @@
         "marketSimpleReturn": 0.0
       },
       {
-        "marketDailyReturn": 0.0
+        "marketDailyReturn": 3.59
       },
       {
-        "dailyReturnDate": "1405/10/06"
+        "dailyReturnDate": "1405/10/07"
       },
       {
         "indexWeeklyReturn": 3.279716476601964
@@ -959,7 +1255,7 @@
         "indexAnnualReturn": 86.4273338325178
       },
       {
-        "indexDailyReturn": -2.4703734400124255
+        "indexDailyReturn": 0.1532966237598809
       },
       {
         "AutoCar_tseWeeklyReturn": 1.8306213017751478
@@ -977,7 +1273,7 @@
         "AutoCar_tseAnnualReturn": null
       },
       {
-        "AutoCar_tseDailyReturn": -1.0411680229775013
+        "AutoCar_tseDailyReturn": -0.21768049340911838
       },
       {
         "Khodran_tseWeeklyReturn": 4.163780810755754
@@ -995,7 +1291,7 @@
         "Khodran_tseAnnualReturn": 99.89835809225957
       },
       {
-        "Khodran_tseDailyReturn": -4.44244744862077
+        "Khodran_tseDailyReturn": 0.14719712147851333
       },
       {
         "AutoAgah_tseWeeklyReturn": 1.6411613272311214
@@ -1013,7 +1309,7 @@
         "AutoAgah_tseAnnualReturn": 107.4963503649635
       },
       {
-        "AutoAgah_tseDailyReturn": -4.260976036382718
+        "AutoAgah_tseDailyReturn": 0.358095516497972
       },
       {
         "AutoDariush_tseWeeklyReturn": -1.374247791387478
@@ -1031,7 +1327,7 @@
         "AutoDariush_tseAnnualReturn": 81.41780499293453
       },
       {
-        "AutoDariush_tseDailyReturn": -2.813127930341594
+        "AutoDariush_tseDailyReturn": 0.8743969676085458
       },
       {
         "TakhtGaz_tseWeeklyReturn": 2.3511045934055534
@@ -1049,7 +1345,7 @@
         "TakhtGaz_tseAnnualReturn": 71.1032028469751
       },
       {
-        "TakhtGaz_tseDailyReturn": -3.2207421503330163
+        "TakhtGaz_tseDailyReturn": 1.1453571253010864
       },
       {
         "BehinRo_tseWeeklyReturn": 0.6428545631839359
@@ -1067,7 +1363,7 @@
         "BehinRo_tseAnnualReturn": 80.13574660633485
       },
       {
-        "BehinRo_tseDailyReturn": -0.5318583129454314
+        "BehinRo_tseDailyReturn": -0.2637864043061348
       },
       {
         "AutoAgah_fundSimpleReturn": 2.96
@@ -1094,10 +1390,10 @@
         "AutoAgah_fundSimpleReturn": -13.61
       },
       {
-        "AutoAgah_fundDailyReturn": -0.23
+        "AutoAgah_fundDailyReturn": 2.01
       },
       {
-        "AutoAgah_fundNAV": 16777360057026.0
+        "AutoAgah_fundNAV": 16974741128219.0
       },
       {
         "AutoDariush_fundSimpleReturn": 2.69
@@ -1124,10 +1420,10 @@
         "AutoDariush_fundSimpleReturn": -18.01
       },
       {
-        "AutoDariush_fundDailyReturn": -0.37
+        "AutoDariush_fundDailyReturn": 2.19
       },
       {
-        "AutoDariush_fundNAV": 14661800486257.0
+        "AutoDariush_fundNAV": 14982716311696.0
       },
       {
         "BehinRo_fundSimpleReturn": 3.57
@@ -1154,10 +1450,10 @@
         "BehinRo_fundSimpleReturn": -19.99
       },
       {
-        "BehinRo_fundDailyReturn": 0.08
+        "BehinRo_fundDailyReturn": 1.93
       },
       {
-        "BehinRo_fundNAV": 23946401464672.0
+        "BehinRo_fundNAV": 24157569032218.0
       },
       {
         "Khodran_fundSimpleReturn": 4.01
@@ -1181,7 +1477,7 @@
         "Khodran_fundDailyReturn": -0.008
       },
       {
-        "Khodran_fundNAV": 22291699314533.0
+        "Khodran_fundNAV": 23184860439926.0
       }
     ],
     "1405/10/03": [
@@ -1234,10 +1530,10 @@
         "marketSimpleReturn": 0.0
       },
       {
-        "marketDailyReturn": 0.0
+        "marketDailyReturn": 3.59
       },
       {
-        "dailyReturnDate": "1405/10/06"
+        "dailyReturnDate": "1405/10/07"
       },
       {
         "indexWeeklyReturn": 3.279716476601964
@@ -1255,7 +1551,7 @@
         "indexAnnualReturn": 86.4273338325178
       },
       {
-        "indexDailyReturn": -2.4703734400124255
+        "indexDailyReturn": 0.1532966237598809
       },
       {
         "AutoCar_tseWeeklyReturn": 1.8306213017751478
@@ -1273,7 +1569,7 @@
         "AutoCar_tseAnnualReturn": null
       },
       {
-        "AutoCar_tseDailyReturn": -1.0411680229775013
+        "AutoCar_tseDailyReturn": -0.21768049340911838
       },
       {
         "Khodran_tseWeeklyReturn": 4.163780810755754
@@ -1291,7 +1587,7 @@
         "Khodran_tseAnnualReturn": 99.89835809225957
       },
       {
-        "Khodran_tseDailyReturn": -4.44244744862077
+        "Khodran_tseDailyReturn": 0.14719712147851333
       },
       {
         "AutoAgah_tseWeeklyReturn": 1.6411613272311214
@@ -1309,7 +1605,7 @@
         "AutoAgah_tseAnnualReturn": 107.4963503649635
       },
       {
-        "AutoAgah_tseDailyReturn": -4.260976036382718
+        "AutoAgah_tseDailyReturn": 0.358095516497972
       },
       {
         "AutoDariush_tseWeeklyReturn": -1.374247791387478
@@ -1327,7 +1623,7 @@
         "AutoDariush_tseAnnualReturn": 81.41780499293453
       },
       {
-        "AutoDariush_tseDailyReturn": -2.813127930341594
+        "AutoDariush_tseDailyReturn": 0.8743969676085458
       },
       {
         "TakhtGaz_tseWeeklyReturn": 2.3511045934055534
@@ -1345,7 +1641,7 @@
         "TakhtGaz_tseAnnualReturn": 71.1032028469751
       },
       {
-        "TakhtGaz_tseDailyReturn": -3.2207421503330163
+        "TakhtGaz_tseDailyReturn": 1.1453571253010864
       },
       {
         "BehinRo_tseWeeklyReturn": 0.6428545631839359
@@ -1363,7 +1659,7 @@
         "BehinRo_tseAnnualReturn": 80.13574660633485
       },
       {
-        "BehinRo_tseDailyReturn": -0.5318583129454314
+        "BehinRo_tseDailyReturn": -0.2637864043061348
       },
       {
         "AutoAgah_fundSimpleReturn": 2.96
@@ -1390,10 +1686,10 @@
         "AutoAgah_fundSimpleReturn": -13.61
       },
       {
-        "AutoAgah_fundDailyReturn": -0.23
+        "AutoAgah_fundDailyReturn": 2.01
       },
       {
-        "AutoAgah_fundNAV": 16777360057026.0
+        "AutoAgah_fundNAV": 16974741128219.0
       },
       {
         "AutoDariush_fundSimpleReturn": 2.69
@@ -1420,10 +1716,10 @@
         "AutoDariush_fundSimpleReturn": -18.01
       },
       {
-        "AutoDariush_fundDailyReturn": -0.37
+        "AutoDariush_fundDailyReturn": 2.19
       },
       {
-        "AutoDariush_fundNAV": 14661800486257.0
+        "AutoDariush_fundNAV": 14982716311696.0
       },
       {
         "BehinRo_fundSimpleReturn": 3.58
@@ -1450,10 +1746,10 @@
         "BehinRo_fundSimpleReturn": -19.99
       },
       {
-        "BehinRo_fundDailyReturn": 0.08
+        "BehinRo_fundDailyReturn": 1.93
       },
       {
-        "BehinRo_fundNAV": 23946401464672.0
+        "BehinRo_fundNAV": 24157569032218.0
       },
       {
         "Khodran_fundSimpleReturn": 4.01
@@ -1477,7 +1773,7 @@
         "Khodran_fundDailyReturn": 0.064
       },
       {
-        "Khodran_fundNAV": 22291699314533.0
+        "Khodran_fundNAV": 23184860439926.0
       }
     ],
     "1405/10/02": [
@@ -1530,10 +1826,10 @@
         "marketSimpleReturn": 0.0
       },
       {
-        "marketDailyReturn": 0.0
+        "marketDailyReturn": 3.59
       },
       {
-        "dailyReturnDate": "1405/10/06"
+        "dailyReturnDate": "1405/10/07"
       },
       {
         "indexWeeklyReturn": 3.279716476601964
@@ -1551,7 +1847,7 @@
         "indexAnnualReturn": 91.64846721861714
       },
       {
-        "indexDailyReturn": -2.4703734400124255
+        "indexDailyReturn": 0.1532966237598809
       },
       {
         "AutoCar_tseWeeklyReturn": 1.8306213017751478
@@ -1569,7 +1865,7 @@
         "AutoCar_tseAnnualReturn": null
       },
       {
-        "AutoCar_tseDailyReturn": -1.0411680229775013
+        "AutoCar_tseDailyReturn": -0.21768049340911838
       },
       {
         "Khodran_tseWeeklyReturn": 4.163780810755754
@@ -1587,7 +1883,7 @@
         "Khodran_tseAnnualReturn": 105.3574297188755
       },
       {
-        "Khodran_tseDailyReturn": -4.44244744862077
+        "Khodran_tseDailyReturn": 0.14719712147851333
       },
       {
         "AutoAgah_tseWeeklyReturn": 1.6411613272311214
@@ -1605,7 +1901,7 @@
         "AutoAgah_tseAnnualReturn": 113.25581395348838
       },
       {
-        "AutoAgah_tseDailyReturn": -4.260976036382718
+        "AutoAgah_tseDailyReturn": 0.358095516497972
       },
       {
         "AutoDariush_tseWeeklyReturn": -1.374247791387478
@@ -1623,7 +1919,7 @@
         "AutoDariush_tseAnnualReturn": 86.34787517135715
       },
       {
-        "AutoDariush_tseDailyReturn": -2.813127930341594
+        "AutoDariush_tseDailyReturn": 0.8743969676085458
       },
       {
         "TakhtGaz_tseWeeklyReturn": 2.3511045934055534
@@ -1641,7 +1937,7 @@
         "TakhtGaz_tseAnnualReturn": 75.71672216356696
       },
       {
-        "TakhtGaz_tseDailyReturn": -3.2207421503330163
+        "TakhtGaz_tseDailyReturn": 1.1453571253010864
       },
       {
         "BehinRo_tseWeeklyReturn": 0.6428545631839359
@@ -1659,7 +1955,7 @@
         "BehinRo_tseAnnualReturn": 84.42753143613501
       },
       {
-        "BehinRo_tseDailyReturn": -0.5318583129454314
+        "BehinRo_tseDailyReturn": -0.2637864043061348
       },
       {
         "AutoAgah_fundSimpleReturn": 2.96
@@ -1686,10 +1982,10 @@
         "AutoAgah_fundSimpleReturn": -13.61
       },
       {
-        "AutoAgah_fundDailyReturn": -0.23
+        "AutoAgah_fundDailyReturn": 2.01
       },
       {
-        "AutoAgah_fundNAV": 16777360057026.0
+        "AutoAgah_fundNAV": 16974741128219.0
       },
       {
         "AutoDariush_fundSimpleReturn": 2.69
@@ -1716,10 +2012,10 @@
         "AutoDariush_fundSimpleReturn": -18.01
       },
       {
-        "AutoDariush_fundDailyReturn": -0.37
+        "AutoDariush_fundDailyReturn": 2.19
       },
       {
-        "AutoDariush_fundNAV": 14661800486257.0
+        "AutoDariush_fundNAV": 14982716311696.0
       },
       {
         "BehinRo_fundSimpleReturn": 3.45
@@ -1746,10 +2042,10 @@
         "BehinRo_fundSimpleReturn": -19.99
       },
       {
-        "BehinRo_fundDailyReturn": 0.08
+        "BehinRo_fundDailyReturn": 1.93
       },
       {
-        "BehinRo_fundNAV": 23946401464672.0
+        "BehinRo_fundNAV": 24157569032218.0
       },
       {
         "Khodran_fundSimpleReturn": 3.94
@@ -1773,7 +2069,7 @@
         "Khodran_fundDailyReturn": -0.004
       },
       {
-        "Khodran_fundNAV": 22291699314533.0
+        "Khodran_fundNAV": 23184860439926.0
       }
     ],
     "1405/10/01": [
@@ -1826,10 +2122,10 @@
         "marketSimpleReturn": 0.0
       },
       {
-        "marketDailyReturn": 0.0
+        "marketDailyReturn": 3.59
       },
       {
-        "dailyReturnDate": "1405/10/06"
+        "dailyReturnDate": "1405/10/07"
       },
       {
         "indexWeeklyReturn": 5.9448206249737146
@@ -1847,7 +2143,7 @@
         "indexAnnualReturn": 93.13686137970846
       },
       {
-        "indexDailyReturn": -2.4703734400124255
+        "indexDailyReturn": 0.1532966237598809
       },
       {
         "AutoCar_tseWeeklyReturn": 4.762206721623335
@@ -1865,7 +2161,7 @@
         "AutoCar_tseAnnualReturn": null
       },
       {
-        "AutoCar_tseDailyReturn": -1.0411680229775013
+        "AutoCar_tseDailyReturn": -0.21768049340911838
       },
       {
         "Khodran_tseWeeklyReturn": 7.284629264403508
@@ -1883,7 +2179,7 @@
         "Khodran_tseAnnualReturn": 107.02024291497976
       },
       {
-        "Khodran_tseDailyReturn": -4.44244744862077
+        "Khodran_tseDailyReturn": 0.14719712147851333
       },
       {
         "AutoAgah_tseWeeklyReturn": 4.688075421668999
@@ -1901,7 +2197,7 @@
         "AutoAgah_tseAnnualReturn": 115.03025718608168
       },
       {
-        "AutoAgah_tseDailyReturn": -4.260976036382718
+        "AutoAgah_tseDailyReturn": 0.358095516497972
       },
       {
         "AutoDariush_tseWeeklyReturn": 1.3952876135316572
@@ -1919,7 +2215,7 @@
         "AutoDariush_tseAnnualReturn": 90.71552364446646
       },
       {
-        "AutoDariush_tseDailyReturn": -2.813127930341594
+        "AutoDariush_tseDailyReturn": 0.8743969676085458
       },
       {
         "TakhtGaz_tseWeeklyReturn": 5.202761839929981
@@ -1937,7 +2233,7 @@
         "TakhtGaz_tseAnnualReturn": 75.00606648871633
       },
       {
-        "TakhtGaz_tseDailyReturn": -3.2207421503330163
+        "TakhtGaz_tseDailyReturn": 1.1453571253010864
       },
       {
         "BehinRo_tseWeeklyReturn": 3.6487391207319795
@@ -1955,7 +2251,7 @@
         "BehinRo_tseAnnualReturn": 86.40133779264214
       },
       {
-        "BehinRo_tseDailyReturn": -0.5318583129454314
+        "BehinRo_tseDailyReturn": -0.2637864043061348
       },
       {
         "AutoAgah_fundSimpleReturn": 4.79
@@ -1982,10 +2278,10 @@
         "AutoAgah_fundSimpleReturn": -13.61
       },
       {
-        "AutoAgah_fundDailyReturn": -0.23
+        "AutoAgah_fundDailyReturn": 2.01
       },
       {
-        "AutoAgah_fundNAV": 16777360057026.0
+        "AutoAgah_fundNAV": 16974741128219.0
       },
       {
         "AutoDariush_fundSimpleReturn": 4.34
@@ -2012,10 +2308,10 @@
         "AutoDariush_fundSimpleReturn": -18.01
       },
       {
-        "AutoDariush_fundDailyReturn": -0.37
+        "AutoDariush_fundDailyReturn": 2.19
       },
       {
-        "AutoDariush_fundNAV": 14661800486257.0
+        "AutoDariush_fundNAV": 14982716311696.0
       },
       {
         "BehinRo_fundSimpleReturn": 5.49
@@ -2042,10 +2338,10 @@
         "BehinRo_fundSimpleReturn": -19.99
       },
       {
-        "BehinRo_fundDailyReturn": 0.08
+        "BehinRo_fundDailyReturn": 1.93
       },
       {
-        "BehinRo_fundNAV": 23946401464672.0
+        "BehinRo_fundNAV": 24157569032218.0
       },
       {
         "Khodran_fundSimpleReturn": 6.43
@@ -2069,7 +2365,7 @@
         "Khodran_fundDailyReturn": -0.004
       },
       {
-        "Khodran_fundNAV": 22291699314533.0
+        "Khodran_fundNAV": 23184860439926.0
       }
     ],
     "1405/09/30": [
@@ -2122,10 +2418,10 @@
         "marketSimpleReturn": 0.0
       },
       {
-        "marketDailyReturn": 0.0
+        "marketDailyReturn": 3.59
       },
       {
-        "dailyReturnDate": "1405/10/06"
+        "dailyReturnDate": "1405/10/07"
       },
       {
         "indexWeeklyReturn": 8.043223495900808
@@ -2143,7 +2439,7 @@
         "indexAnnualReturn": 94.05845700691061
       },
       {
-        "indexDailyReturn": -2.4703734400124255
+        "indexDailyReturn": 0.1532966237598809
       },
       {
         "AutoCar_tseWeeklyReturn": 4.8885785029521935
@@ -2161,7 +2457,7 @@
         "AutoCar_tseAnnualReturn": null
       },
       {
-        "AutoCar_tseDailyReturn": -1.0411680229775013
+        "AutoCar_tseDailyReturn": -0.21768049340911838
       },
       {
         "Khodran_tseWeeklyReturn": 10.502658080131392
@@ -2179,7 +2475,7 @@
         "Khodran_tseAnnualReturn": 107.52435064935064
       },
       {
-        "Khodran_tseDailyReturn": -4.44244744862077
+        "Khodran_tseDailyReturn": 0.14719712147851333
       },
       {
         "AutoAgah_tseWeeklyReturn": 7.825064481869215
@@ -2197,7 +2493,7 @@
         "AutoAgah_tseAnnualReturn": 116.50418888042651
       },
       {
-        "AutoAgah_tseDailyReturn": -4.260976036382718
+        "AutoAgah_tseDailyReturn": 0.358095516497972
       },
       {
         "AutoDariush_tseWeeklyReturn": 0.7498801063783407
@@ -2215,7 +2511,7 @@
         "AutoDariush_tseAnnualReturn": 90.95190877540902
       },
       {
-        "AutoDariush_tseDailyReturn": -2.813127930341594
+        "AutoDariush_tseDailyReturn": 0.8743969676085458
       },
       {
         "TakhtGaz_tseWeeklyReturn": 8.358792006811239
@@ -2233,7 +2529,7 @@
         "TakhtGaz_tseAnnualReturn": 76.40440277211577
       },
       {
-        "TakhtGaz_tseDailyReturn": -3.2207421503330163
+        "TakhtGaz_tseDailyReturn": 1.1453571253010864
       },
       {
         "BehinRo_tseWeeklyReturn": 5.853528830813644
@@ -2251,7 +2547,7 @@
         "BehinRo_tseAnnualReturn": 88.16340310600945
       },
       {
-        "BehinRo_tseDailyReturn": -0.5318583129454314
+        "BehinRo_tseDailyReturn": -0.2637864043061348
       },
       {
         "AutoAgah_fundSimpleReturn": 6.6
@@ -2278,10 +2574,10 @@
         "AutoAgah_fundSimpleReturn": -13.61
       },
       {
-        "AutoAgah_fundDailyReturn": -0.23
+        "AutoAgah_fundDailyReturn": 2.01
       },
       {
-        "AutoAgah_fundNAV": 16777360057026.0
+        "AutoAgah_fundNAV": 16974741128219.0
       },
       {
         "AutoDariush_fundSimpleReturn": 5.93
@@ -2308,10 +2604,10 @@
         "AutoDariush_fundSimpleReturn": -18.01
       },
       {
-        "AutoDariush_fundDailyReturn": -0.37
+        "AutoDariush_fundDailyReturn": 2.19
       },
       {
-        "AutoDariush_fundNAV": 14661800486257.0
+        "AutoDariush_fundNAV": 14982716311696.0
       },
       {
         "BehinRo_fundSimpleReturn": 7.86
@@ -2338,10 +2634,10 @@
         "BehinRo_fundSimpleReturn": -19.99
       },
       {
-        "BehinRo_fundDailyReturn": 0.08
+        "BehinRo_fundDailyReturn": 1.93
       },
       {
-        "BehinRo_fundNAV": 23946401464672.0
+        "BehinRo_fundNAV": 24157569032218.0
       },
       {
         "Khodran_fundSimpleReturn": 8.66
@@ -2365,7 +2661,7 @@
         "Khodran_fundDailyReturn": 3.1029
       },
       {
-        "Khodran_fundNAV": 22291699314533.0
+        "Khodran_fundNAV": 23184860439926.0
       }
     ],
     "1405/09/29": [
@@ -2418,10 +2714,10 @@
         "marketSimpleReturn": 0.0
       },
       {
-        "marketDailyReturn": 0.0
+        "marketDailyReturn": 3.59
       },
       {
-        "dailyReturnDate": "1405/10/06"
+        "dailyReturnDate": "1405/10/07"
       },
       {
         "indexWeeklyReturn": 9.99551398573292
@@ -2439,7 +2735,7 @@
         "indexAnnualReturn": 93.30656811232278
       },
       {
-        "indexDailyReturn": -2.4703734400124255
+        "indexDailyReturn": 0.1532966237598809
       },
       {
         "AutoCar_tseWeeklyReturn": 6.0871269022271575
@@ -2457,7 +2753,7 @@
         "AutoCar_tseAnnualReturn": null
       },
       {
-        "AutoCar_tseDailyReturn": -1.0411680229775013
+        "AutoCar_tseDailyReturn": -0.21768049340911838
       },
       {
         "Khodran_tseWeeklyReturn": 13.924501424501424
@@ -2475,7 +2771,7 @@
         "Khodran_tseAnnualReturn": 108.91428571428573
       },
       {
-        "Khodran_tseDailyReturn": -4.44244744862077
+        "Khodran_tseDailyReturn": 0.14719712147851333
       },
       {
         "AutoAgah_tseWeeklyReturn": 13.678618857901725
@@ -2493,7 +2789,7 @@
         "AutoAgah_tseAnnualReturn": 122.33766233766235
       },
       {
-        "AutoAgah_tseDailyReturn": -4.260976036382718
+        "AutoAgah_tseDailyReturn": 0.358095516497972
       },
       {
         "AutoDariush_tseWeeklyReturn": 5.722864569328673
@@ -2511,7 +2807,7 @@
         "AutoDariush_tseAnnualReturn": 97.00208768267224
       },
       {
-        "AutoDariush_tseDailyReturn": -2.813127930341594
+        "AutoDariush_tseDailyReturn": 0.8743969676085458
       },
       {
         "TakhtGaz_tseWeeklyReturn": 13.300113017569096
@@ -2529,7 +2825,7 @@
         "TakhtGaz_tseAnnualReturn": 83.04423603618557
       },
       {
-        "TakhtGaz_tseDailyReturn": -3.2207421503330163
+        "TakhtGaz_tseDailyReturn": 1.1453571253010864
       },
       {
         "BehinRo_tseWeeklyReturn": 11.20969317959742
@@ -2547,7 +2843,7 @@
         "BehinRo_tseAnnualReturn": 93.42624065261727
       },
       {
-        "BehinRo_tseDailyReturn": -0.5318583129454314
+        "BehinRo_tseDailyReturn": -0.2637864043061348
       },
       {
         "AutoAgah_fundSimpleReturn": 5.85
@@ -2574,10 +2870,10 @@
         "AutoAgah_fundSimpleReturn": -13.61
       },
       {
-        "AutoAgah_fundDailyReturn": -0.23
+        "AutoAgah_fundDailyReturn": 2.01
       },
       {
-        "AutoAgah_fundNAV": 16777360057026.0
+        "AutoAgah_fundNAV": 16974741128219.0
       },
       {
         "AutoDariush_fundSimpleReturn": 4.53
@@ -2604,10 +2900,10 @@
         "AutoDariush_fundSimpleReturn": -18.01
       },
       {
-        "AutoDariush_fundDailyReturn": -0.37
+        "AutoDariush_fundDailyReturn": 2.19
       },
       {
-        "AutoDariush_fundNAV": 14661800486257.0
+        "AutoDariush_fundNAV": 14982716311696.0
       },
       {
         "BehinRo_fundSimpleReturn": 6.83
@@ -2634,10 +2930,10 @@
         "BehinRo_fundSimpleReturn": -19.99
       },
       {
-        "BehinRo_fundDailyReturn": 0.08
+        "BehinRo_fundDailyReturn": 1.93
       },
       {
-        "BehinRo_fundNAV": 23946401464672.0
+        "BehinRo_fundNAV": 24157569032218.0
       },
       {
         "Khodran_fundSimpleReturn": 8.05
@@ -2661,311 +2957,11 @@
         "Khodran_fundDailyReturn": -0.6713
       },
       {
-        "Khodran_fundNAV": 22291699314533.0
-      }
-    ],
-    "1405/09/28": [
-      {
-        "key": "SIMPLE_WEEKLY",
-        "fromDate": "1405/09/21",
-        "toDate": "1405/09/28",
-        "marketSimpleReturn": 6.96
-      },
-      {
-        "key": "SIMPLE_MONTHLY",
-        "fromDate": "1405/08/28",
-        "toDate": "1405/09/28",
-        "marketSimpleReturn": 26.45
-      },
-      {
-        "key": "SIMPLE_MONTHLY3",
-        "fromDate": "1405/06/29",
-        "toDate": "1405/09/28",
-        "marketSimpleReturn": 45.53
-      },
-      {
-        "key": "SIMPLE_MONTHLY6",
-        "fromDate": "1405/04/01",
-        "toDate": "1405/09/28",
-        "marketSimpleReturn": 109.2
-      },
-      {
-        "key": "SIMPLE_YEARLY",
-        "fromDate": "1404/09/28",
-        "toDate": "1405/09/28",
-        "marketSimpleReturn": 181.67
-      },
-      {
-        "key": "SIMPLE_ALL_DAYS",
-        "fromDate": "1404/09/24",
-        "toDate": "1405/09/28",
-        "marketSimpleReturn": 184.61
-      },
-      {
-        "key": "MAX_SIMPLE_WEEKLY",
-        "fromDate": "1405/02/27",
-        "toDate": "1405/03/03",
-        "marketSimpleReturn": 5.27
-      },
-      {
-        "key": "MIN_SIMPLE_WEEKLY",
-        "fromDate": "1405/01/21",
-        "toDate": "1405/01/28",
-        "marketSimpleReturn": 0.0
-      },
-      {
-        "marketDailyReturn": 0.0
-      },
-      {
-        "dailyReturnDate": "1405/10/06"
-      },
-      {
-        "indexWeeklyReturn": 13.556274673398178
-      },
-      {
-        "indexMonthlyReturn": 47.02436212912377
-      },
-      {
-        "indexQuarterlyReturn": 55.275445042207934
-      },
-      {
-        "indexSixmonthsReturn": 98.36399151613075
-      },
-      {
-        "indexAnnualReturn": 99.70396517899206
-      },
-      {
-        "indexDailyReturn": -2.4703734400124255
-      },
-      {
-        "AutoCar_tseWeeklyReturn": 12.389023405972559
-      },
-      {
-        "AutoCar_tseMonthlyReturn": 42.97937879695388
-      },
-      {
-        "AutoCar_tseQuarterlyReturn": 59.88900583676203
-      },
-      {
-        "AutoCar_tseSixmonthsReturn": null
-      },
-      {
-        "AutoCar_tseAnnualReturn": null
-      },
-      {
-        "AutoCar_tseDailyReturn": -1.0411680229775013
-      },
-      {
-        "Khodran_tseWeeklyReturn": 15.91471801925722
-      },
-      {
-        "Khodran_tseMonthlyReturn": 45.25136455041655
-      },
-      {
-        "Khodran_tseQuarterlyReturn": 63.18745158791634
-      },
-      {
-        "Khodran_tseSixmonthsReturn": 102.6045840679596
-      },
-      {
-        "Khodran_tseAnnualReturn": 111.73366834170855
-      },
-      {
-        "Khodran_tseDailyReturn": -4.44244744862077
-      },
-      {
-        "AutoAgah_tseWeeklyReturn": 15.890895924689222
-      },
-      {
-        "AutoAgah_tseMonthlyReturn": 44.330878300516055
-      },
-      {
-        "AutoAgah_tseQuarterlyReturn": 61.6100981767181
-      },
-      {
-        "AutoAgah_tseSixmonthsReturn": 112.64486602199749
-      },
-      {
-        "AutoAgah_tseAnnualReturn": 125.40688575899843
-      },
-      {
-        "AutoAgah_tseDailyReturn": -4.260976036382718
-      },
-      {
-        "AutoDariush_tseWeeklyReturn": 10.813665166681972
-      },
-      {
-        "AutoDariush_tseMonthlyReturn": 38.12385531135531
-      },
-      {
-        "AutoDariush_tseQuarterlyReturn": 51.33253903555528
-      },
-      {
-        "AutoDariush_tseSixmonthsReturn": 90.95584744421585
-      },
-      {
-        "AutoDariush_tseAnnualReturn": 104.95116772823778
-      },
-      {
-        "AutoDariush_tseDailyReturn": -2.813127930341594
-      },
-      {
-        "TakhtGaz_tseWeeklyReturn": 14.872850058035242
-      },
-      {
-        "TakhtGaz_tseMonthlyReturn": 36.456505389822006
-      },
-      {
-        "TakhtGaz_tseQuarterlyReturn": 67.62645315266764
-      },
-      {
-        "TakhtGaz_tseSixmonthsReturn": 89.97469679783615
-      },
-      {
-        "TakhtGaz_tseAnnualReturn": 85.11307600748172
-      },
-      {
-        "TakhtGaz_tseDailyReturn": -3.2207421503330163
-      },
-      {
-        "BehinRo_tseWeeklyReturn": 14.778444077755864
-      },
-      {
-        "BehinRo_tseMonthlyReturn": 43.99899015400152
-      },
-      {
-        "BehinRo_tseQuarterlyReturn": 51.600042526047204
-      },
-      {
-        "BehinRo_tseSixmonthsReturn": 100.40053404539387
-      },
-      {
-        "BehinRo_tseAnnualReturn": 98.87726638772664
-      },
-      {
-        "BehinRo_tseDailyReturn": -0.5318583129454314
-      },
-      {
-        "AutoAgah_fundSimpleReturn": 8.51
-      },
-      {
-        "AutoAgah_fundSimpleReturn": 37.8
-      },
-      {
-        "AutoAgah_fundSimpleReturn": 50.26
-      },
-      {
-        "AutoAgah_fundSimpleReturn": 97.46
-      },
-      {
-        "AutoAgah_fundSimpleReturn": 110.06
-      },
-      {
-        "AutoAgah_fundSimpleReturn": 174.26
-      },
-      {
-        "AutoAgah_fundSimpleReturn": 16.4
-      },
-      {
-        "AutoAgah_fundSimpleReturn": -13.61
-      },
-      {
-        "AutoAgah_fundDailyReturn": -0.23
-      },
-      {
-        "AutoAgah_fundNAV": 16777360057026.0
-      },
-      {
-        "AutoDariush_fundSimpleReturn": 7.73
-      },
-      {
-        "AutoDariush_fundSimpleReturn": 33.57
-      },
-      {
-        "AutoDariush_fundSimpleReturn": 41.84
-      },
-      {
-        "AutoDariush_fundSimpleReturn": 87.4
-      },
-      {
-        "AutoDariush_fundSimpleReturn": 97.1
-      },
-      {
-        "AutoDariush_fundSimpleReturn": 129.93
-      },
-      {
-        "AutoDariush_fundSimpleReturn": 27.95
-      },
-      {
-        "AutoDariush_fundSimpleReturn": -18.01
-      },
-      {
-        "AutoDariush_fundDailyReturn": -0.37
-      },
-      {
-        "AutoDariush_fundNAV": 14661800486257.0
-      },
-      {
-        "BehinRo_fundSimpleReturn": 9.91
-      },
-      {
-        "BehinRo_fundSimpleReturn": 38.26
-      },
-      {
-        "BehinRo_fundSimpleReturn": 43.92
-      },
-      {
-        "BehinRo_fundSimpleReturn": 85.91
-      },
-      {
-        "BehinRo_fundSimpleReturn": 89.44
-      },
-      {
-        "BehinRo_fundSimpleReturn": 169.53
-      },
-      {
-        "BehinRo_fundSimpleReturn": 30.15
-      },
-      {
-        "BehinRo_fundSimpleReturn": -19.99
-      },
-      {
-        "BehinRo_fundDailyReturn": 0.08
-      },
-      {
-        "BehinRo_fundNAV": 23946401464672.0
-      },
-      {
-        "Khodran_fundSimpleReturn": 11.34
-      },
-      {
-        "Khodran_fundSimpleReturn": 43.71
-      },
-      {
-        "Khodran_fundSimpleReturn": 54.31
-      },
-      {
-        "Khodran_fundSimpleReturn": 102.72
-      },
-      {
-        "Khodran_fundSimpleReturn": 104.3
-      },
-      {
-        "Khodran_fundSimpleReturn": 144.32
-      },
-      {
-        "Khodran_fundDailyReturn": 1.5124
-      },
-      {
-        "Khodran_fundNAV": 22291699314533.0
+        "Khodran_fundNAV": 23184860439926.0
       }
     ]
   },
   "indexHistory": [
-    {
-      "date": "1404/09/02",
-      "value": 388174.0
-    },
     {
       "date": "1404/09/04",
       "value": 398074.0
@@ -4017,6 +4013,10 @@
     {
       "date": "1405/10/06",
       "value": 864206.9
+    },
+    {
+      "date": "1405/10/07",
+      "value": 865531.7
     }
   ],
   "fundHistory": {}
